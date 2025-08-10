@@ -1,0 +1,53 @@
+<!-- Anthony Mercer, 6/29/25 -->
+ <!DOCTYPE html>
+ <html>
+    <head>
+        <Title>Meme Moves?!</Title>
+        <!-- link added from css and js files -->
+         <script src="Move Meme JS.js"></script>
+         <link rel="stylesheet" href="memestyle.css">
+    </head>
+    <body> 
+        
+        <header>
+        <h1>Meme Movie</h1>
+            <nav>
+                <!-- I have styles inside html because it won't correctly edit with the css file -->
+                <a href="home.html" id="home1" style="color: rgb(5, 5, 5); font-size: xx-large;" >Home</a>
+            <a href="Meme page.html" id="home" style="color: rgb(5, 5, 5); font-size: xx-large;" >Meme</a>
+            <a href="Objectives.html" id="board" style="color: rgb(0, 0, 0); font-size: xx-large;" >Objectives</a>
+            <a href="Dice game.html" id="game" style="color: rgb(0, 0, 0); font-size: xx-large;" >Dice Game</a>
+            <a href="create.html" id="create" style="color: rgb(0, 0, 0); font-size: xx-large;" >Create with Anthony</a>
+            <a href="palindrome.html" id="plaindrome" style="color: rgb(0, 0, 0); font-size: xx-large;" >Palindrome Checker</a>
+            <a href="tables.html" id="table" style="color: rgb(0, 0, 0); font-size: xx-large;" >Table</a>
+            <a href="input validation.html" id="ipv" style="color: rgb(0, 0, 0); font-size: xx-large;" >Input Validation</a>
+            </nav>
+            <!-- initially I had the div above the nav and it was throwing the whole page in a weird positioning -->
+            <div id="controls">
+                <button style="font-size: xx-large;" id="startbtn" onclick="startmoving()">Start</button>
+                <button style="font-size: xx-large;" id="stopbtn" onclick="stopmoving()" disabled>Stop</button>
+            </div>
+        </header>
+        <!-- added a fun little paragraph for the "game" -->
+    <br><p>This meme can move with the press of the 'Start' button. Press 'Stop' when dizzy!</p>
+    <br>
+    <br>
+    <!-- this defines the game area -->
+    <div id="gamearea">
+            <!-- here is my meme -->
+            <img id="meme" alt="meme" src="meme.jpg">
+    </div>
+   
+    </body>
+    <!-- footer from one of the last projects -->
+<footer> Anthony Mercer
+    <br>
+University of Advancing Technology
+<br>
+2625 W Baseline Rd
+<br>
+Tempe, AZ 85283
+<br>
+Enjoy!
+</footer>
+ </html>

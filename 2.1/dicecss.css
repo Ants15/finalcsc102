@@ -1,0 +1,65 @@
+/* Declaration blok:
+selector{
+    Property: value;
+    property2: value;
+}
+*/
+body {
+    color: azure;
+    background-color: rgb(177, 5, 5);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: fantasy;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    font-size: 20px;
+}
+button{
+    font-size: 50px;
+}
+#output {
+    border: 5px solid black;
+    align-self: center;
+    padding: 30px;
+    width: 100%;
+    max-width: 6000px;
+    min-height: 300px;
+    background-color: rgba(0, 0, 0, 0.1);
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1 {
+    font-size: 65px;
+    font-family: fantasy;
+    font-weight: lighter;
+    margin: 20px 0;
+}
+div {
+    border: 5px solid black;
+    padding: 20px;
+    width: 200px;
+    margin: 20px;
+}
+img {
+    width: 50%;
+    height: auto;
+    margin: 20px auto;
+}
+footer {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    padding-top: 100px;
+}
+

@@ -1,0 +1,81 @@
+/* Declaration blok:
+selector{
+    Property: value;
+    property2: value;
+}
+*/
+
+body{
+    background-color: rgb(245, 240, 167);
+    color: rgb(255, 94, 0);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    font-family: fantasy;
+    text-align: center;
+    padding: 20px;
+    font-size: 50px;
+}
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+    font-size: 20px;
+}
+footer{
+    text-align: center;
+    margin-right: 200px;
+    padding-top: 200px;
+}
+#meme{
+    width:500px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+h1{
+    text-align: center;
+    font-size: 65px;
+}
+p{
+   text-align: center;
+   font-size: xx-large;
+}
+#gamearea {
+    position: relative;
+    width: 100%;
+    height: 90vh; 
+    overflow: hidden;
+}
+#controls {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px 0;
+    background-color: rgb(63, 20, 20);
+    padding: 20px;
+    border-radius: 10px;
+}
+#controls button {
+    font-size: xx-large;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#startbtn {
+    background-color: chartreuse;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#stopbtn {
+    background-color: crimson;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
